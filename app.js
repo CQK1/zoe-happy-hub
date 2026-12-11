@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Penguin Quiet Hub — Gentle, Zero-Pressure Polar Interactive Card Deck
+   Penguin Quiet Hub — Simple, Short, Pure Companionship Card Deck
    ========================================================================== */
 
 (function () {
@@ -167,80 +167,80 @@
     `;
   }
 
-  /* ---------- Gentle, Zero-Pressure Content (Zero "Zoe" after cover!) ---------- */
-  const WORRY_BUBBLES = [
-    { label: "好累", emoji: "☁️", bg: "#dff1ff", edge: "#b7dcff" },
-    { label: "沉沉的", emoji: "🫧", bg: "#dff7f1", edge: "#b4e8dc" },
-    { label: "想静静", emoji: "🌙", bg: "#e8edff", edge: "#c6d2ff" },
-    { label: "发会儿呆", emoji: "🐧", bg: "#e2f3ff", edge: "#badfff" },
-    { label: "闷闷的", emoji: "🍃", bg: "#dff6f0", edge: "#b2e6d8" },
-    { label: "不想说话", emoji: "☕", bg: "#fff4d6", edge: "#ffe19e" },
-    { label: "叹口气", emoji: "✨", bg: "#eaeeff", edge: "#c8d3ff" },
-    { label: "头晕晕", emoji: "🧊", bg: "#e4f4ff", edge: "#bde0ff" },
-    { label: "什么都不想", emoji: "☀️", bg: "#e3f7f2", edge: "#b9eadf" }
+  /* ---------- Simple Short Cute Companionship Content (Zero preaching/advice!) ---------- */
+  const POP_BUBBLES = [
+    { label: "啵", emoji: "🫧", bg: "#dff1ff", edge: "#b7dcff" },
+    { label: "噗", emoji: "☁️", bg: "#dff7f1", edge: "#b4e8dc" },
+    { label: "啪", emoji: "✨", bg: "#e8edff", edge: "#c6d2ff" },
+    { label: "咕噜", emoji: "🐧", bg: "#e2f3ff", edge: "#badfff" },
+    { label: "扑通", emoji: "🧊", bg: "#dff6f0", edge: "#b2e6d8" },
+    { label: "咔嚓", emoji: "🌙", bg: "#fff4d6", edge: "#ffe19e" },
+    { label: "叮", emoji: "⭐", bg: "#eaeeff", edge: "#c8d3ff" },
+    { label: "咻", emoji: "🍃", bg: "#e4f4ff", edge: "#bde0ff" },
+    { label: "嘭", emoji: "☀️", bg: "#e3f7f2", edge: "#b9eadf" }
   ];
 
   const PENGUIN_LINES = [
-    "企鹅挪过来坐下了，今天咱们一起什么都不干 🐧",
-    "企鹅递过来一杯温水：不想喝也没关系，放旁边就好 ☕",
-    "今天只要呼吸着、待着，就已经够了 ☁️",
-    "企鹅拍了拍冰面：累了就躺着，没人催你 🧊",
-    "不想笑就不用笑，安安静静发会儿呆也挺舒服 🍃",
-    "企鹅一直都在旁边呢，想戳就随便戳 🐧"
+    "企鹅晃晃悠悠走过来了 🐧",
+    "企鹅坐下来陪着你 🧊",
+    "企鹅拍了拍小翅膀 ✨",
+    "企鹅歪了歪脑袋 🐧",
+    "企鹅打了个小小的哈欠 ☁️",
+    "企鹅一直都在旁边呢 🐧"
   ];
 
   const TRASH_ITEMS = [
-    { text: "心里闷闷的", reply: "扔进去啦，不用一直自己扛着 ☁️" },
-    { text: "脑子乱糟糟", reply: "先收起来吧，今天不用理它 🧊" },
-    { text: "浑身没力气", reply: "没力气就歇着，完全不用逼自己动 🌙" }
+    { text: "一朵小乌云", reply: "咻！丢进去啦 ☁️" },
+    { text: "一点小烦躁", reply: "咚！没影啦 🧊" },
+    { text: "一团小乱麻", reply: "咔嚓，不见啦 ✨" }
   ];
 
-  const GENTLE_QUOTES = [
-    { icon: "☕", text: "如果现在口渴，可以慢慢喝口温水；不想动，继续躺着也没事。" },
-    { icon: "🐧", text: "企鹅每天有一半时间都在冰上发呆，发呆本来就是正经事。" },
-    { icon: "🌙", text: "天黑了就盖好被子，白天累了就闭会儿眼，不用管时间。" },
-    { icon: "🍃", text: "风吹过来的时候不用去追它，坐着感受一下凉凉的就好。" },
-    { icon: "☁️", text: "乌云想飘多久就飘多久，你不用负责把它赶走。" },
-    { icon: "🍲", text: "今天要是能吃上一口热乎的东西，就已经是很不错的一天了。" },
-    { icon: "🧊", text: "不用时刻都有精神，像企鹅一样慢吞吞晃悠就很舒服。" },
-    { icon: "✨", text: "外面很吵，但在这个小角落里，你可以完全安静一会儿。" }
+  const CUTE_LINES = [
+    { icon: "🐧", text: "企鹅摇摇晃晃路过，给你比了个耶。" },
+    { icon: "☁️", text: "今天的云朵软绵绵的。" },
+    { icon: "🧊", text: "企鹅在冰面上滑了一跤，又爬起来了。" },
+    { icon: "🌙", text: "月亮亮亮的，企鹅陪着你。" },
+    { icon: "🍃", text: "风吹过来，凉丝丝的。" },
+    { icon: "✨", text: "企鹅口袋里藏了一颗小星星。" },
+    { icon: "🐧", text: "两只企鹅排排坐，一起发呆。" },
+    { icon: "☀️", text: "晒晒太阳，暖烘烘的。" }
   ];
 
   const ENDING_STAGES = [
     {
       mascot: "🐧",
-      title: "好啦，翻到底啦",
-      desc: "真的再点就没有了。"
+      title: "翻到底啦",
+      desc: "再点就没有了哦。"
     },
     {
       mascot: "👀",
-      title: "还点？",
-      desc: "说了再点就没有了，后面真是空的。"
+      title: "还点呀",
+      desc: "真的没有下一页啦。"
     },
     {
       mascot: "🧊",
-      title: "真的一页不剩啦",
-      desc: "再戳下去企鹅都要原地打滚了。"
+      title: "真没啦",
+      desc: "企鹅都要原地滑冰跑路了。"
     },
     {
       mascot: "🐧",
-      title: "好吧，送你最后一只小企鹅",
-      desc: "不用勉强自己做什么，开心一点，我带你创业 🐧"
+      title: "送你最后一只小企鹅",
+      desc: "别不开心，我带你创业 🐧"
     },
     {
       mascot: "☁️",
-      title: "这回是真的真的一页都没有了",
-      desc: "想发呆就发呆，想再翻一遍就点下面。"
+      title: "这回真的没了",
+      desc: "想再玩一遍就点下面 🐧"
     }
   ];
 
   const ENDING_FLOAT_WORDS = [
-    "发呆 +1 ☁️",
-    "暖暖 +1 ☀️",
-    "企鹅陪坐 🐧",
-    "吹吹风 🍃",
-    "松口气 🫧",
-    "慢慢来 ✨"
+    "企鹅 +1 🐧",
+    "云朵 +1 ☁️",
+    "星星 +1 ✨",
+    "太阳 +1 ☀️",
+    "泡泡 +1 🫧",
+    "微风 +1 🍃"
   ];
 
   /* ---------- Deck Definition (Cover + 7 Cards + Ending = 9 Pages) ---------- */
@@ -248,55 +248,55 @@
     {
       id: "cover",
       theme: "cover",
-      hint: "点一下页面，弹走这一页 🐧",
+      hint: "点一下页面 🐧",
       render: renderCoverCard
     },
     {
       id: "bubble",
       theme: "bubble",
-      hint: "点空白处或左右滑走看下一页 →",
+      hint: "点空白处或滑走看下一页 →",
       render: renderBubbleCard
     },
     {
       id: "penguin",
       theme: "penguin",
-      hint: "点空白处或左右滑走看下一页 →",
+      hint: "点空白处或滑走看下一页 →",
       render: renderPenguinCard
     },
     {
       id: "trash",
       theme: "trash",
-      hint: "点空白处或滑走继续 →",
+      hint: "点空白处或滑走看下一页 →",
       render: renderTrashCard
     },
     {
       id: "gacha",
       theme: "gacha",
-      hint: "多点几下也行，点空白处换页 →",
+      hint: "点空白处或滑走看下一页 →",
       render: renderGachaCard
     },
     {
       id: "breathe",
       theme: "breathe",
-      hint: "直接点击或滑走也可以 →",
+      hint: "点空白处或滑走看下一页 →",
       render: renderBreatheCard
     },
     {
       id: "battery",
       theme: "battery",
-      hint: "点空白处划走看下一张 →",
+      hint: "点空白处或滑走看下一页 →",
       render: renderBatteryCard
     },
     {
       id: "facts",
       theme: "facts",
-      hint: "再翻一页就是最后啦 🐧",
+      hint: "再点一下就到底啦 🐧",
       render: renderFactsCard
     },
     {
       id: "ending",
       theme: "ending",
-      hint: "已经到最后啦（不信你再点一下试试 👀）",
+      hint: "已经到底啦（再点试试 👀）",
       render: renderEndingCard
     }
   ];
@@ -319,7 +319,7 @@
     const el = document.createElement("article");
     el.className = "card card-cover";
     el.innerHTML = `
-      <div class="cover-tag">🐧 企鹅小站 · 随便点点</div>
+      <div class="cover-tag">🐧 企鹅小站</div>
       <div class="cover-center">
         <div class="mascot-wrap" aria-hidden="true">
           <span class="mascot-sparkle s1">✨</span>
@@ -332,13 +332,10 @@
           <span class="zoe-letter">Z</span><span class="zoe-letter">o</span><span class="zoe-letter">e</span>
         </h1>
 
-        <p class="cover-subtitle">
-          什么都不用想，什么都不用做，<br />
-          点一下，把这一页弹走。
-        </p>
+        <p class="cover-subtitle">企鹅来啦，点一下弹走这页 🐧</p>
       </div>
 
-      <div class="cover-cta">点一下，弹走这一页 🐧</div>
+      <div class="cover-cta">点一下 🐧</div>
     `;
     return el;
   }
@@ -348,13 +345,13 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-ice">🫧 01 · 捏捏泡泡</span>
+        <span class="card-badge badge-ice">🫧 01 · 捏泡泡</span>
         <span class="card-page-num">1 / 7</span>
       </div>
-      <p class="card-quote">“不用想原因，也不用急着变好。把沉沉的感觉全变成小泡泡，啪啪捏掉就好。”</p>
+      <p class="card-quote">“啪、啪、啪，捏几个泡泡玩吧。”</p>
       <div class="card-body">
         <div class="bubble-grid" data-interactive="true"></div>
-        <div class="status-pill" id="bubbleStatus">随便点几个听个响 (0/9)</div>
+        <div class="status-pill" id="bubbleStatus">捏了 0/9 个 🫧</div>
       </div>
       <div class="card-footer-tip">点空白处或滑走 <span class="swipe-arrow">→</span></div>
     `;
@@ -363,7 +360,7 @@
     const status = el.querySelector("#bubbleStatus");
     let poppedCount = 0;
 
-    WORRY_BUBBLES.forEach((item) => {
+    POP_BUBBLES.forEach((item) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "worry-bubble";
@@ -387,13 +384,13 @@
         const rect = btn.getBoundingClientRect();
         burstParticles(rect.left + rect.width / 2, rect.top + rect.height / 2, [item.emoji, "✨", "🫧"], 7);
 
-        if (poppedCount === WORRY_BUBBLES.length) {
-          status.textContent = "全捏完啦，听个响就挺舒服的 🫧";
+        if (poppedCount === POP_BUBBLES.length) {
+          status.textContent = "全捏完啦 ✨";
           status.classList.add("complete");
           SoundFX.celebrate();
           burstParticles(window.innerWidth / 2, window.innerHeight / 2, ["✨", "☁️", "🫧", "🐧", "🍃"], 15);
         } else {
-          status.textContent = `捏爆了 ${poppedCount}/9 个泡泡 🫧`;
+          status.textContent = `捏了 ${poppedCount}/9 个 🫧`;
         }
       });
 
@@ -408,19 +405,19 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-slate">🐧 02 · 企鹅陪坐中</span>
+        <span class="card-badge badge-slate">🐧 02 · 小企鹅</span>
         <span class="card-page-num">2 / 7</span>
       </div>
-      <p class="card-quote">“什么都不想做也没关系。不用努力，不用证明什么，企鹅就在旁边陪你坐会儿。”</p>
+      <p class="card-quote">“企鹅在这里陪你发会儿呆。”</p>
       <div class="card-body">
         <div class="penguin-stage" data-interactive="true">
           <button type="button" class="penguin-btn" aria-label="戳一下企鹅">
             ${penguinSVG("penguin-svg")}
           </button>
-          <div class="penguin-speech">戳一下这只企鹅，它只会呆呆地陪着你 🐧</div>
+          <div class="penguin-speech">戳一下企鹅 🐧</div>
         </div>
       </div>
-      <div class="card-footer-tip">点击空白处或滑走 <span class="swipe-arrow">→</span></div>
+      <div class="card-footer-tip">点空白处或滑走 <span class="swipe-arrow">→</span></div>
     `;
 
     const penguinBtn = el.querySelector(".penguin-btn");
@@ -455,10 +452,10 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-teal">🗑️ 03 · 扔掉沉重</span>
+        <span class="card-badge badge-teal">🗑️ 03 · 扔纸团</span>
         <span class="card-page-num">3 / 7</span>
       </div>
-      <p class="card-quote">“如果心里装了太多太重的东西，选几个扔进垃圾桶里，先放一放。”</p>
+      <p class="card-quote">“团一团，丢进去，听个响。”</p>
       <div class="card-body">
         <div class="trash-box" data-interactive="true">
           <div class="mood-chips"></div>
@@ -472,7 +469,7 @@
               <path d="M35 58 Q40 62 45 58" stroke="#215B4F" stroke-width="2.5" stroke-linecap="round" fill="none"/>
             </svg>
           </div>
-          <div class="trash-reply">点上面的标签，帮它们找个地方先放着 ☁️</div>
+          <div class="trash-reply">点一下丢进去玩 🫧</div>
         </div>
       </div>
       <div class="card-footer-tip">点空白处或滑走 <span class="swipe-arrow">→</span></div>
@@ -504,7 +501,7 @@
         burstParticles(rect.left + rect.width / 2, rect.top + rect.height / 2, ["✨", "☁️", "🍃", "🫧"], 8);
 
         if (tossed === TRASH_ITEMS.length) {
-          reply.textContent = "都丢掉啦，现在可以安安静静松口气 🍃";
+          reply.textContent = "全都丢光光啦 🐧";
           SoundFX.celebrate();
         } else {
           reply.textContent = item.reply;
@@ -522,17 +519,17 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-indigo">🧊 04 · 企鹅盲盒</span>
+        <span class="card-badge badge-indigo">🧊 04 · 企鹅扭蛋</span>
         <span class="card-page-num">4 / 7</span>
       </div>
-      <p class="card-quote">“不讲大道理，也不催你振作。点一下，让企鹅随机递过来一点小放松。”</p>
+      <p class="card-quote">“摇一颗小企鹅扭蛋看看。”</p>
       <div class="card-body">
         <div class="gacha-stage" data-interactive="true">
           <div class="gacha-machine">
             <span class="gacha-capsule">🐧</span>
           </div>
-          <button type="button" class="gacha-btn">摇一个企鹅盲盒 🐧</button>
-          <div class="gacha-result">随便点点看，掉出什么都行～</div>
+          <button type="button" class="gacha-btn">摇一颗 🐧</button>
+          <div class="gacha-result">看看里面藏着什么 🐧</div>
         </div>
       </div>
       <div class="card-footer-tip">点空白处或滑走 <span class="swipe-arrow">→</span></div>
@@ -548,10 +545,10 @@
       e.stopPropagation();
       SoundFX.gacha();
 
-      let idx = Math.floor(Math.random() * GENTLE_QUOTES.length);
-      if (idx === lastIdx) idx = (idx + 1) % GENTLE_QUOTES.length;
+      let idx = Math.floor(Math.random() * CUTE_LINES.length);
+      if (idx === lastIdx) idx = (idx + 1) % CUTE_LINES.length;
       lastIdx = idx;
-      const item = GENTLE_QUOTES[idx];
+      const item = CUTE_LINES[idx];
 
       machine.classList.remove("shake");
       void machine.offsetWidth;
@@ -575,23 +572,23 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-ice">🌬️ 05 · 慢慢呼吸</span>
+        <span class="card-badge badge-ice">☁️ 05 · 小云朵</span>
         <span class="card-page-num">5 / 7</span>
       </div>
-      <p class="card-quote">“如果愿意的话，可以跟着这团小云慢慢呼出一口气；不想点直接划走也可以。”</p>
+      <p class="card-quote">“小云朵一鼓一鼓的，软乎乎。”</p>
       <div class="card-body">
         <div class="breathe-stage" data-interactive="true">
           <div class="breathe-ring-wrap">
             <div class="breathe-halo"></div>
             <div class="breathe-orb">
               <span class="breathe-face">🐧</span>
-              <span class="breathe-phase">慢慢来</span>
+              <span class="breathe-phase">呼——</span>
             </div>
           </div>
-          <button type="button" class="breathe-btn">跟着慢慢呼吸 🌬️</button>
+          <button type="button" class="breathe-btn">点一下看它飘 ☁️</button>
         </div>
       </div>
-      <div class="card-footer-tip">直接点击或滑走也可以 <span class="swipe-arrow">→</span></div>
+      <div class="card-footer-tip">点空白处或滑走 <span class="swipe-arrow">→</span></div>
     `;
 
     const wrap = el.querySelector(".breathe-ring-wrap");
@@ -612,8 +609,8 @@
       clearTimers();
       wrap.classList.remove("inhale", "hold", "exhale");
       face.textContent = "🐧";
-      phaseEl.textContent = "慢慢来";
-      btn.textContent = "跟着慢慢呼吸 🌬️";
+      phaseEl.textContent = "呼——";
+      btn.textContent = "点一下看它飘 ☁️";
       btn.classList.remove("running");
     }
 
@@ -621,15 +618,15 @@
       if (!running) return;
       wrap.classList.remove("hold", "exhale");
       wrap.classList.add("inhale");
-      face.textContent = "😌";
-      phaseEl.textContent = "慢慢吸气…";
+      face.textContent = "☁️";
+      phaseEl.textContent = "吸气…";
 
       timers.push(setTimeout(() => {
         if (!running) return;
         wrap.classList.remove("inhale");
         wrap.classList.add("hold");
-        face.textContent = "☁️";
-        phaseEl.textContent = "轻轻停一下";
+        face.textContent = "✨";
+        phaseEl.textContent = "飘一会儿";
       }, 3800));
 
       timers.push(setTimeout(() => {
@@ -637,7 +634,7 @@
         wrap.classList.remove("hold");
         wrap.classList.add("exhale");
         face.textContent = "🐧";
-        phaseEl.textContent = "慢慢呼出去～";
+        phaseEl.textContent = "呼气～";
       }, 5200));
 
       timers.push(setTimeout(() => {
@@ -653,7 +650,7 @@
       } else {
         running = true;
         SoundFX.tone(440, 0.22, "sine", 0.055, 0, 520);
-        btn.textContent = "停下来歇会儿";
+        btn.textContent = "停下来";
         btn.classList.add("running");
         runCycle();
       }
@@ -668,10 +665,10 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-amber">☀️ 06 · 攒一点暖光</span>
+        <span class="card-badge badge-amber">☀️ 06 · 攒小光</span>
         <span class="card-page-num">6 / 7</span>
       </div>
-      <p class="card-quote">“觉得冷或累的时候，不用急着往前走。随便点几下，先攒一点暖呼呼的小光。”</p>
+      <p class="card-quote">“点一下，亮一点点小太阳。”</p>
       <div class="card-body">
         <div class="battery-stage" data-interactive="true">
           <div class="battery-shell">
@@ -681,11 +678,11 @@
             </div>
             <div class="battery-cap"></div>
           </div>
-          <button type="button" class="charge-btn">攒一点小光 ☀️</button>
-          <div class="battery-msg">点一下就多一点暖光，不点也没关系 ☁️</div>
+          <button type="button" class="charge-btn">点亮一点 ☀️</button>
+          <div class="battery-msg">亮晶晶的 ☀️</div>
         </div>
       </div>
-      <div class="card-footer-tip">点空白处划走看下一张 <span class="swipe-arrow">→</span></div>
+      <div class="card-footer-tip">点空白处或滑走 <span class="swipe-arrow">→</span></div>
     `;
 
     const fill = el.querySelector(".battery-fill");
@@ -697,11 +694,11 @@
     let celebrated = false;
 
     const states = [
-      "一点点来，不着急 ☁️",
-      "又暖了一点点 ✨",
-      "慢悠悠攒着，够自己暖和就好 ☀️",
-      "暖呼呼的了，待着就很舒服 🐧",
-      "满格暖光已存好，留着慢慢用 🌙"
+      "亮了一点点 ✨",
+      "又亮一点啦 ☀️",
+      "暖烘烘的 ☁️",
+      "快满啦 🐧",
+      "亮堂堂的，好暖和 ☀️"
     ];
 
     btn.addEventListener("click", (e) => {
@@ -717,9 +714,9 @@
       if (pct >= 100) {
         fill.classList.add("full");
         msg.textContent = pct > 100
-          ? `多出来的暖光（${pct}%）也先帮你存着 ✨`
+          ? `满满的小太阳（${pct}%）☀️`
           : states[4];
-        btn.textContent = "再多存一点 ☀️";
+        btn.textContent = "再点亮一点 ☀️";
         if (!celebrated) {
           celebrated = true;
           SoundFX.celebrate();
@@ -746,10 +743,10 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-ice">🐧 07 · 一直都在的事</span>
+        <span class="card-badge badge-ice">🐧 07 · 陪着你</span>
         <span class="card-page-num">7 / 7</span>
       </div>
-      <p class="card-quote">“不管今天过得怎么样，下面这几件事一直都在：”</p>
+      <p class="card-quote">“企鹅一直都在旁边：”</p>
       <div class="card-body">
         <div class="facts-panel">
           <div class="fact-row">
@@ -767,12 +764,12 @@
           <div class="fact-row fact-startup">
             <span class="fact-icon">🚀</span>
             <span>我带你创业</span>
-            <span class="fact-subtag">企鹅一直在 🐧</span>
+            <span class="fact-subtag">企鹅在 🐧</span>
           </div>
-          <p class="facts-signoff">—— 不用急，慢慢来 🐧</p>
+          <p class="facts-signoff">—— 🐧</p>
         </div>
       </div>
-      <div class="card-footer-tip">再点一下翻到最后 <span class="swipe-arrow">→</span></div>
+      <div class="card-footer-tip">再点一下就到底啦 <span class="swipe-arrow">→</span></div>
     `;
     return el;
   }
@@ -781,12 +778,12 @@
     const el = document.createElement("article");
     el.className = "card card-ending";
     el.innerHTML = `
-      <div class="card-badge badge-slate">🐧 到最后啦</div>
+      <div class="card-badge badge-slate">🐧 最后一页</div>
       <div class="cover-center">
         <div class="ending-mascot">🐧</div>
-        <h2 class="ending-title">好啦，翻到底啦</h2>
-        <p class="ending-desc">真的再点就没有了。</p>
-        <div class="ending-counter-pill">已被戳了 0 下</div>
+        <h2 class="ending-title">翻到底啦</h2>
+        <p class="ending-desc">再点就没有了哦。</p>
+        <div class="ending-counter-pill">戳了 0 下</div>
       </div>
       <button type="button" class="replay-btn" data-interactive="true">再看一遍 ↻</button>
     `;
@@ -811,7 +808,7 @@
       title.textContent = stage.title;
       desc.textContent = stage.desc;
 
-      counterPill.textContent = `不信邪地戳了 ${extraTaps} 下 🐧`;
+      counterPill.textContent = `戳了 ${extraTaps} 下 🐧`;
       counterPill.classList.add("show");
 
       const x = clientX || window.innerWidth / 2;
@@ -905,7 +902,7 @@
       SoundFX.coverPop();
       card.classList.add("pop-away");
       burstParticles(cx, cy, ["🐧", "✨", "☁️", "🫧", "🍃"], 18);
-      floatLabel(cx, cy - 20, "弹走啦 🐧");
+      floatLabel(cx, cy - 20, "咻——弹走啦 🐧");
     } else {
       SoundFX.swipe();
       card.style.transform = "";
