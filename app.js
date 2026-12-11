@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Mood Debug Hub — Cool Polar Penguin & STEM Interactive Card Deck
+   Penguin Quiet Hub — Gentle, Zero-Pressure Polar Interactive Card Deck
    ========================================================================== */
 
 (function () {
@@ -50,65 +50,65 @@
     },
 
     coverPop() {
-      this.tone(523.25, 0.13, "triangle", 0.085, 0.0);
-      this.tone(659.25, 0.13, "triangle", 0.085, 0.06);
-      this.tone(783.99, 0.15, "triangle", 0.085, 0.12);
-      this.tone(1046.5, 0.22, "sine", 0.075, 0.18);
+      this.tone(523.25, 0.13, "triangle", 0.08, 0.0);
+      this.tone(659.25, 0.13, "triangle", 0.08, 0.06);
+      this.tone(783.99, 0.15, "triangle", 0.08, 0.12);
+      this.tone(1046.5, 0.22, "sine", 0.07, 0.18);
     },
 
     swipe() {
-      this.tone(440, 0.12, "sine", 0.055, 0, 680);
+      this.tone(440, 0.12, "sine", 0.05, 0, 660);
     },
 
     pop() {
-      this.tone(360, 0.09, "sine", 0.09, 0, 820);
+      this.tone(360, 0.09, "sine", 0.085, 0, 800);
     },
 
     penguinBoop() {
-      this.tone(540, 0.09, "triangle", 0.075, 0, 720);
-      this.tone(720, 0.11, "sine", 0.065, 0.07, 640);
+      this.tone(520, 0.09, "triangle", 0.07, 0, 690);
+      this.tone(690, 0.11, "sine", 0.06, 0.07, 620);
     },
 
     chomp() {
-      this.tone(290, 0.09, "triangle", 0.08, 0, 520);
-      this.tone(660, 0.13, "sine", 0.07, 0.09, 880);
+      this.tone(290, 0.09, "triangle", 0.075, 0, 500);
+      this.tone(640, 0.13, "sine", 0.065, 0.09, 820);
     },
 
     gacha() {
-      this.tone(523.25, 0.08, "sine", 0.07, 0.0);
-      this.tone(659.25, 0.08, "sine", 0.07, 0.07);
-      this.tone(783.99, 0.08, "sine", 0.07, 0.14);
-      this.tone(987.77, 0.18, "triangle", 0.08, 0.21);
+      this.tone(523.25, 0.08, "sine", 0.065, 0.0);
+      this.tone(659.25, 0.08, "sine", 0.065, 0.07);
+      this.tone(783.99, 0.08, "sine", 0.065, 0.14);
+      this.tone(987.77, 0.18, "triangle", 0.07, 0.21);
     },
 
     charge(pct) {
-      const base = 380 + Math.min(pct, 120) * 4.5;
-      this.tone(base, 0.12, "triangle", 0.08, 0, base * 1.18);
+      const base = 370 + Math.min(pct, 120) * 4.2;
+      this.tone(base, 0.12, "sine", 0.075, 0, base * 1.15);
     },
 
     wiggle() {
-      this.tone(420, 0.09, "sine", 0.07, 0, 540);
-      this.tone(540, 0.11, "sine", 0.06, 0.08, 460);
+      this.tone(420, 0.09, "sine", 0.065, 0, 540);
+      this.tone(540, 0.11, "sine", 0.055, 0.08, 460);
     },
 
     celebrate() {
-      const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5];
-      notes.forEach((n, i) => this.tone(n, 0.2, "triangle", 0.07, i * 0.06));
+      const notes = [523.25, 659.25, 783.99, 1046.5];
+      notes.forEach((n, i) => this.tone(n, 0.22, "sine", 0.065, i * 0.07));
     }
   };
 
   /* ---------- Particle & Floating Label Effects ---------- */
   const fxLayer = document.getElementById("fxLayer");
 
-  function burstParticles(x, y, emojis = ["✨", "🧊", "🐧", "⚡", "⭐"], count = 12) {
+  function burstParticles(x, y, emojis = ["✨", "☁️", "🐧", "🫧", "🍃"], count = 11) {
     for (let i = 0; i < count; i++) {
       const el = document.createElement("span");
       el.className = "fx-particle";
       el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
       const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.55;
-      const dist = 48 + Math.random() * 88;
+      const dist = 48 + Math.random() * 86;
       const dx = Math.cos(angle) * dist;
-      const dy = Math.sin(angle) * dist - 24;
+      const dy = Math.sin(angle) * dist - 22;
       const rot = (Math.random() - 0.5) * 140;
       const dur = 680 + Math.random() * 380;
 
@@ -141,79 +141,69 @@
   function penguinSVG(className = "") {
     return `
       <svg class="${className}" viewBox="0 0 180 170" width="144" height="136" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- Ice shadow -->
         <ellipse cx="90" cy="152" rx="50" ry="10" fill="#CBE4FA" opacity="0.8"/>
-        <!-- Feet -->
         <ellipse cx="68" cy="144" rx="15" ry="8" fill="#FFAE42" stroke="#E08B1F" stroke-width="2.4"/>
         <ellipse cx="112" cy="144" rx="15" ry="8" fill="#FFAE42" stroke="#E08B1F" stroke-width="2.4"/>
-        <!-- Left & Right flippers -->
         <path class="penguin-wing-l" d="M40 76 C22 86 22 114 38 118 C46 120 50 108 50 96 Z" fill="#2A3B4D"/>
         <path class="penguin-wing-r" d="M140 76 C158 86 158 114 142 118 C134 120 130 108 130 96 Z" fill="#2A3B4D"/>
-        <!-- Outer chubby body -->
         <path d="M90 22 C54 22 36 52 36 92 C36 128 56 146 90 146 C124 146 144 128 144 92 C144 52 126 22 90 22 Z" fill="#2A3B4D"/>
-        <!-- White belly & face patch -->
         <path d="M90 42 C78 42 74 50 68 50 C54 50 48 64 48 86 C48 122 64 139 90 139 C116 139 132 122 132 86 C132 64 126 50 112 50 C106 50 102 42 90 42 Z" fill="#FFFFFF"/>
-        <!-- Ice-blue scarf -->
         <path d="M51 86 Q90 99 129 86 L127 98 Q90 111 53 98 Z" fill="#3B9EFF"/>
         <path d="M107 95 L119 93 L123 117 L109 114 Z" fill="#2484E6"/>
-        <!-- Normal eyes -->
         <g class="penguin-eyes-normal">
           <circle cx="71" cy="65" r="5" fill="#1F2E3D"/>
           <circle cx="109" cy="65" r="5" fill="#1F2E3D"/>
           <circle cx="69.4" cy="63.2" r="1.7" fill="#FFFFFF"/>
           <circle cx="107.4" cy="63.2" r="1.7" fill="#FFFFFF"/>
         </g>
-        <!-- Happy/poked eyes -->
         <g class="penguin-eyes-happy">
           <path d="M64 66 Q71 58 78 66" stroke="#1F2E3D" stroke-width="3.2" stroke-linecap="round" fill="none"/>
           <path d="M102 66 Q109 58 116 66" stroke="#1F2E3D" stroke-width="3.2" stroke-linecap="round" fill="none"/>
         </g>
-        <!-- Beak -->
         <path d="M81 73 Q90 69 99 73 Q90 84 81 73 Z" fill="#FFAE42" stroke="#E08B1F" stroke-width="1.8" stroke-linejoin="round"/>
-        <!-- Subtle cool blush dots -->
         <ellipse cx="60" cy="74" rx="5.5" ry="3.2" fill="#9ED4FF" opacity="0.65"/>
         <ellipse cx="120" cy="74" rx="5.5" ry="3.2" fill="#9ED4FF" opacity="0.65"/>
       </svg>
     `;
   }
 
-  /* ---------- Data for Interactive Toys (Zero "Zoe" after cover!) ---------- */
+  /* ---------- Gentle, Zero-Pressure Content (Zero "Zoe" after cover!) ---------- */
   const WORRY_BUBBLES = [
-    { label: "好烦", emoji: "🧊", bg: "#dff1ff", edge: "#b7dcff" },
-    { label: "有点累", emoji: "☕", bg: "#dff7f1", edge: "#b4e8dc" },
-    { label: "卡壳了", emoji: "⚡", bg: "#e8edff", edge: "#c6d2ff" },
-    { label: "没电了", emoji: "🔋", bg: "#fff4d6", edge: "#ffe19e" },
-    { label: "想摆烂", emoji: "🐧", bg: "#e2f3ff", edge: "#badfff" },
-    { label: "小焦虑", emoji: "✨", bg: "#dff6f0", edge: "#b2e6d8" },
-    { label: "杂念多", emoji: "🎯", bg: "#eaeeff", edge: "#c8d3ff" },
-    { label: "莫名emo", emoji: "☀️", bg: "#e4f4ff", edge: "#bde0ff" },
-    { label: "算了", emoji: "🚀", bg: "#e3f7f2", edge: "#b9eadf" }
+    { label: "好累", emoji: "☁️", bg: "#dff1ff", edge: "#b7dcff" },
+    { label: "沉沉的", emoji: "🫧", bg: "#dff7f1", edge: "#b4e8dc" },
+    { label: "想静静", emoji: "🌙", bg: "#e8edff", edge: "#c6d2ff" },
+    { label: "发会儿呆", emoji: "🐧", bg: "#e2f3ff", edge: "#badfff" },
+    { label: "闷闷的", emoji: "🍃", bg: "#dff6f0", edge: "#b2e6d8" },
+    { label: "不想说话", emoji: "☕", bg: "#fff4d6", edge: "#ffe19e" },
+    { label: "叹口气", emoji: "✨", bg: "#eaeeff", edge: "#c8d3ff" },
+    { label: "头晕晕", emoji: "🧊", bg: "#e4f4ff", edge: "#bde0ff" },
+    { label: "什么都不想", emoji: "☀️", bg: "#e3f7f2", edge: "#b9eadf" }
   ];
 
   const PENGUIN_LINES = [
-    "企鹅拍了拍你：天塌不下来，先喘口气 🐧",
-    "检测到过度内耗，已强制帮你关掉后台进程 ⚡",
-    "很多破事过一周回头看，连个 bug 都算不上",
-    "今天效率低一点也完全合法，允许临时降频 ☕",
-    "企鹅在线值班，不开心随时可以来吐槽 🧊",
-    "再戳企鹅就要收咨询费了（开玩笑的，免费管够）🐧"
+    "企鹅挪过来坐下了，今天咱们一起什么都不干 🐧",
+    "企鹅递过来一杯温水：不想喝也没关系，放旁边就好 ☕",
+    "今天只要呼吸着、待着，就已经够了 ☁️",
+    "企鹅拍了拍冰面：累了就躺着，没人催你 🧊",
+    "不想笑就不用笑，安安静静发会儿呆也挺舒服 🍃",
+    "企鹅一直都在旁边呢，想戳就随便戳 🐧"
   ];
 
   const TRASH_ITEMS = [
-    { text: "无意义的消耗", reply: "已永久删除！大脑内存已释放，留给更值得的事 ✨" },
-    { text: "莫名其妙的烦", reply: "已粉碎！不值得你多浪费一秒钟算力 ⚡" },
-    { text: "低电量警报 1%", reply: "清空完毕！今天剩下的时间只管轻松 🧊" }
+    { text: "心里闷闷的", reply: "扔进去啦，不用一直自己扛着 ☁️" },
+    { text: "脑子乱糟糟", reply: "先收起来吧，今天不用理它 🧊" },
+    { text: "浑身没力气", reply: "没力气就歇着，完全不用逼自己动 🌙" }
   ];
 
-  const SUPPLY_QUOTES = [
-    { icon: "☕", text: "今日建议：买杯喜欢的喝的，其他事明天再排优先级。" },
-    { icon: "🐧", text: "企鹅冷知识：走路摇摇晃晃也能翻山越岭，慢一点照样赢。" },
-    { icon: "🧠", text: "科学提醒：情绪低落只是多巴胺暂时掉线，不是你不够好。" },
-    { icon: "🎯", text: "允许自己今天只做个及格线选手，没必要事事满分。" },
-    { icon: "🧊", text: "坏心情就像临时报错，重启一下状态就好，别跟自己较劲。" },
-    { icon: "🚀", text: "别被眼前这点小波折绊住，后面还有更大更好玩的项目等着干。" },
-    { icon: "☀️", text: "实在不想思考，就先关掉脑子放空十分钟，非常管用。" },
-    { icon: "🔋", text: "实力一直都在，只是今天刚好需要充会儿电而已。" }
+  const GENTLE_QUOTES = [
+    { icon: "☕", text: "如果现在口渴，可以慢慢喝口温水；不想动，继续躺着也没事。" },
+    { icon: "🐧", text: "企鹅每天有一半时间都在冰上发呆，发呆本来就是正经事。" },
+    { icon: "🌙", text: "天黑了就盖好被子，白天累了就闭会儿眼，不用管时间。" },
+    { icon: "🍃", text: "风吹过来的时候不用去追它，坐着感受一下凉凉的就好。" },
+    { icon: "☁️", text: "乌云想飘多久就飘多久，你不用负责把它赶走。" },
+    { icon: "🍲", text: "今天要是能吃上一口热乎的东西，就已经是很不错的一天了。" },
+    { icon: "🧊", text: "不用时刻都有精神，像企鹅一样慢吞吞晃悠就很舒服。" },
+    { icon: "✨", text: "外面很吵，但在这个小角落里，你可以完全安静一会儿。" }
   ];
 
   const ENDING_STAGES = [
@@ -230,27 +220,27 @@
     {
       mascot: "🧊",
       title: "真的一页不剩啦",
-      desc: "再戳下去企鹅都要原地滑冰跑路了。"
-    },
-    {
-      mascot: "🚀",
-      title: "行吧，最后一条隐藏彩蛋",
-      desc: "别不开心了，调整好状态，回头带你搞大事！"
+      desc: "再戳下去企鹅都要原地打滚了。"
     },
     {
       mascot: "🐧",
+      title: "好吧，送你最后一只小企鹅",
+      desc: "不用勉强自己做什么，开心一点，我带你创业 🐧"
+    },
+    {
+      mascot: "☁️",
       title: "这回是真的真的一页都没有了",
-      desc: "心情好点没？想再玩一遍就点下面。"
+      desc: "想发呆就发呆，想再翻一遍就点下面。"
     }
   ];
 
   const ENDING_FLOAT_WORDS = [
-    "心态 +1 🧊",
-    "电量 +10 ⚡",
-    "好运 +1 ✨",
-    "搞钱 +1 🚀",
-    "企鹅拍拍 🐧",
-    "烦恼 -99 🎯"
+    "发呆 +1 ☁️",
+    "暖暖 +1 ☀️",
+    "企鹅陪坐 🐧",
+    "吹吹风 🍃",
+    "松口气 🫧",
+    "慢慢来 ✨"
   ];
 
   /* ---------- Deck Definition (Cover + 7 Cards + Ending = 9 Pages) ---------- */
@@ -258,7 +248,7 @@
     {
       id: "cover",
       theme: "cover",
-      hint: "点一下页面，弹走不开心 🐧",
+      hint: "点一下页面，弹走这一页 🐧",
       render: renderCoverCard
     },
     {
@@ -270,31 +260,31 @@
     {
       id: "penguin",
       theme: "penguin",
-      hint: "戳完企鹅点空白处，划走这一页 →",
+      hint: "点空白处或左右滑走看下一页 →",
       render: renderPenguinCard
     },
     {
       id: "trash",
       theme: "trash",
-      hint: "清空完点击或滑走继续 →",
+      hint: "点空白处或滑走继续 →",
       render: renderTrashCard
     },
     {
       id: "gacha",
       theme: "gacha",
-      hint: "多抽几条也行，点空白处换页 →",
+      hint: "多点几下也行，点空白处换页 →",
       render: renderGachaCard
     },
     {
       id: "breathe",
       theme: "breathe",
-      hint: "呼完这口气，点击进入下一页 →",
+      hint: "直接点击或滑走也可以 →",
       render: renderBreatheCard
     },
     {
       id: "battery",
       theme: "battery",
-      hint: "充完电啦，点击划走看下一张 →",
+      hint: "点空白处划走看下一张 →",
       render: renderBatteryCard
     },
     {
@@ -329,12 +319,12 @@
     const el = document.createElement("article");
     el.className = "card card-cover";
     el.innerHTML = `
-      <div class="cover-tag">🐧 情绪异常排查中 · v1.0</div>
+      <div class="cover-tag">🐧 企鹅小站 · 随便点点</div>
       <div class="cover-center">
         <div class="mascot-wrap" aria-hidden="true">
           <span class="mascot-sparkle s1">✨</span>
-          <span class="mascot-sparkle s2">🧊</span>
-          <span class="mascot-sparkle s3">⚡</span>
+          <span class="mascot-sparkle s2">☁️</span>
+          <span class="mascot-sparkle s3">🍃</span>
           ${penguinSVG()}
         </div>
 
@@ -343,8 +333,8 @@
         </h1>
 
         <p class="cover-subtitle">
-          检测到今日心情略低，<br />
-          点一下把这页和坏情绪一起弹走。
+          什么都不用想，什么都不用做，<br />
+          点一下，把这一页弹走。
         </p>
       </div>
 
@@ -358,15 +348,15 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-ice">🫧 01 · 压力释放阀</span>
+        <span class="card-badge badge-ice">🫧 01 · 捏捏泡泡</span>
         <span class="card-page-num">1 / 7</span>
       </div>
-      <p class="card-quote">“先别急着分析原因，把烦人的念头全缩成泡泡——啪啪点掉。”</p>
+      <p class="card-quote">“不用想原因，也不用急着变好。把沉沉的感觉全变成小泡泡，啪啪捏掉就好。”</p>
       <div class="card-body">
         <div class="bubble-grid" data-interactive="true"></div>
-        <div class="status-pill" id="bubbleStatus">点泡泡把它们全捏爆 (0/9)</div>
+        <div class="status-pill" id="bubbleStatus">随便点几个听个响 (0/9)</div>
       </div>
-      <div class="card-footer-tip">点完空白处轻点或滑走 <span class="swipe-arrow">→</span></div>
+      <div class="card-footer-tip">点空白处或滑走 <span class="swipe-arrow">→</span></div>
     `;
 
     const grid = el.querySelector(".bubble-grid");
@@ -395,15 +385,15 @@
         SoundFX.pop();
 
         const rect = btn.getBoundingClientRect();
-        burstParticles(rect.left + rect.width / 2, rect.top + rect.height / 2, [item.emoji, "✨", "🧊"], 7);
+        burstParticles(rect.left + rect.width / 2, rect.top + rect.height / 2, [item.emoji, "✨", "🫧"], 7);
 
         if (poppedCount === WORRY_BUBBLES.length) {
-          status.textContent = "全部清零，大脑内存已释放 100% ⚡";
+          status.textContent = "全捏完啦，听个响就挺舒服的 🫧";
           status.classList.add("complete");
           SoundFX.celebrate();
-          burstParticles(window.innerWidth / 2, window.innerHeight / 2, ["✨", "🧊", "⚡", "🐧", "🚀"], 16);
+          burstParticles(window.innerWidth / 2, window.innerHeight / 2, ["✨", "☁️", "🫧", "🐧", "🍃"], 15);
         } else {
-          status.textContent = `已清理 ${poppedCount}/9 个干扰项 🫧`;
+          status.textContent = `捏爆了 ${poppedCount}/9 个泡泡 🫧`;
         }
       });
 
@@ -418,16 +408,16 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-slate">🐧 02 · 企鹅值班中</span>
+        <span class="card-badge badge-slate">🐧 02 · 企鹅陪坐中</span>
         <span class="card-page-num">2 / 7</span>
       </div>
-      <p class="card-quote">“今天效率低一点也完全合法。系统允许偶尔降频运行，先缓口气。”</p>
+      <p class="card-quote">“什么都不想做也没关系。不用努力，不用证明什么，企鹅就在旁边陪你坐会儿。”</p>
       <div class="card-body">
         <div class="penguin-stage" data-interactive="true">
           <button type="button" class="penguin-btn" aria-label="戳一下企鹅">
             ${penguinSVG("penguin-svg")}
           </button>
-          <div class="penguin-speech">戳一下这只企鹅，听听值班员怎么说 🐧</div>
+          <div class="penguin-speech">戳一下这只企鹅，它只会呆呆地陪着你 🐧</div>
         </div>
       </div>
       <div class="card-footer-tip">点击空白处或滑走 <span class="swipe-arrow">→</span></div>
@@ -454,7 +444,7 @@
       const rect = penguinBtn.getBoundingClientRect();
       const x = e.clientX || rect.left + rect.width / 2;
       const y = e.clientY || rect.top + rect.height / 2;
-      burstParticles(x, y, ["🐧", "🧊", "✨", "⚡"], 6);
+      burstParticles(x, y, ["🐧", "☁️", "✨", "🍃"], 6);
     });
 
     return el;
@@ -465,10 +455,10 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-teal">🗑️ 03 · 情绪回收站</span>
+        <span class="card-badge badge-teal">🗑️ 03 · 扔掉沉重</span>
         <span class="card-page-num">3 / 7</span>
       </div>
-      <p class="card-quote">“把今天让人皱眉的破事，直接扔进回收站彻底清空。”</p>
+      <p class="card-quote">“如果心里装了太多太重的东西，选几个扔进垃圾桶里，先放一放。”</p>
       <div class="card-body">
         <div class="trash-box" data-interactive="true">
           <div class="mood-chips"></div>
@@ -482,10 +472,10 @@
               <path d="M35 58 Q40 62 45 58" stroke="#215B4F" stroke-width="2.5" stroke-linecap="round" fill="none"/>
             </svg>
           </div>
-          <div class="trash-reply">点上面的标签，直接拖进回收站粉碎 ⚡</div>
+          <div class="trash-reply">点上面的标签，帮它们找个地方先放着 ☁️</div>
         </div>
       </div>
-      <div class="card-footer-tip">清空完点击空白处或滑走 <span class="swipe-arrow">→</span></div>
+      <div class="card-footer-tip">点空白处或滑走 <span class="swipe-arrow">→</span></div>
     `;
 
     const chipsWrap = el.querySelector(".mood-chips");
@@ -511,10 +501,10 @@
         binWrap.classList.add("chomp");
 
         const rect = binWrap.getBoundingClientRect();
-        burstParticles(rect.left + rect.width / 2, rect.top + rect.height / 2, ["✨", "🧊", "⚡", "🎯"], 8);
+        burstParticles(rect.left + rect.width / 2, rect.top + rect.height / 2, ["✨", "☁️", "🍃", "🫧"], 8);
 
         if (tossed === TRASH_ITEMS.length) {
-          reply.textContent = "回收站已彻底清空！轻装上阵，继续走 ✨";
+          reply.textContent = "都丢掉啦，现在可以安安静静松口气 🍃";
           SoundFX.celebrate();
         } else {
           reply.textContent = item.reply;
@@ -532,20 +522,20 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-indigo">🧊 04 · 随机补给机</span>
+        <span class="card-badge badge-indigo">🧊 04 · 企鹅盲盒</span>
         <span class="card-page-num">4 / 7</span>
       </div>
-      <p class="card-quote">“讲大道理太无聊，让企鹅补给机随机掉一条实用安慰。”</p>
+      <p class="card-quote">“不讲大道理，也不催你振作。点一下，让企鹅随机递过来一点小放松。”</p>
       <div class="card-body">
         <div class="gacha-stage" data-interactive="true">
           <div class="gacha-machine">
             <span class="gacha-capsule">🐧</span>
           </div>
-          <button type="button" class="gacha-btn">抽一条补给 ⚡</button>
-          <div class="gacha-result">点按钮看看随机刷新出什么～</div>
+          <button type="button" class="gacha-btn">摇一个企鹅盲盒 🐧</button>
+          <div class="gacha-result">随便点点看，掉出什么都行～</div>
         </div>
       </div>
-      <div class="card-footer-tip">抽完点空白处或滑走 <span class="swipe-arrow">→</span></div>
+      <div class="card-footer-tip">点空白处或滑走 <span class="swipe-arrow">→</span></div>
     `;
 
     const machine = el.querySelector(".gacha-machine");
@@ -558,10 +548,10 @@
       e.stopPropagation();
       SoundFX.gacha();
 
-      let idx = Math.floor(Math.random() * SUPPLY_QUOTES.length);
-      if (idx === lastIdx) idx = (idx + 1) % SUPPLY_QUOTES.length;
+      let idx = Math.floor(Math.random() * GENTLE_QUOTES.length);
+      if (idx === lastIdx) idx = (idx + 1) % GENTLE_QUOTES.length;
       lastIdx = idx;
-      const item = SUPPLY_QUOTES[idx];
+      const item = GENTLE_QUOTES[idx];
 
       machine.classList.remove("shake");
       void machine.offsetWidth;
@@ -574,7 +564,7 @@
       result.classList.add("pop");
 
       const rect = machine.getBoundingClientRect();
-      burstParticles(rect.left + rect.width / 2, rect.top + rect.height / 2, [item.icon, "✨", "🧊", "⚡"], 8);
+      burstParticles(rect.left + rect.width / 2, rect.top + rect.height / 2, [item.icon, "✨", "☁️", "🍃"], 8);
     });
 
     return el;
@@ -585,23 +575,23 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-ice">🌬️ 05 · 降频深呼吸</span>
+        <span class="card-badge badge-ice">🌬️ 05 · 慢慢呼吸</span>
         <span class="card-page-num">5 / 7</span>
       </div>
-      <p class="card-quote">“肩膀沉下去，呼吸放慢四秒，先把心跳和思绪调回正常频率。”</p>
+      <p class="card-quote">“如果愿意的话，可以跟着这团小云慢慢呼出一口气；不想点直接划走也可以。”</p>
       <div class="card-body">
         <div class="breathe-stage" data-interactive="true">
           <div class="breathe-ring-wrap">
             <div class="breathe-halo"></div>
             <div class="breathe-orb">
               <span class="breathe-face">🐧</span>
-              <span class="breathe-phase">准备好了吗</span>
+              <span class="breathe-phase">慢慢来</span>
             </div>
           </div>
-          <button type="button" class="breathe-btn">开始 4 秒深呼吸 🌬️</button>
+          <button type="button" class="breathe-btn">跟着慢慢呼吸 🌬️</button>
         </div>
       </div>
-      <div class="card-footer-tip">放松好就点击或滑走 <span class="swipe-arrow">→</span></div>
+      <div class="card-footer-tip">直接点击或滑走也可以 <span class="swipe-arrow">→</span></div>
     `;
 
     const wrap = el.querySelector(".breathe-ring-wrap");
@@ -622,8 +612,8 @@
       clearTimers();
       wrap.classList.remove("inhale", "hold", "exhale");
       face.textContent = "🐧";
-      phaseEl.textContent = "准备好了吗";
-      btn.textContent = "开始 4 秒深呼吸 🌬️";
+      phaseEl.textContent = "慢慢来";
+      btn.textContent = "跟着慢慢呼吸 🌬️";
       btn.classList.remove("running");
     }
 
@@ -638,8 +628,8 @@
         if (!running) return;
         wrap.classList.remove("inhale");
         wrap.classList.add("hold");
-        face.textContent = "🧊";
-        phaseEl.textContent = "稳住停一下";
+        face.textContent = "☁️";
+        phaseEl.textContent = "轻轻停一下";
       }, 3800));
 
       timers.push(setTimeout(() => {
@@ -647,7 +637,7 @@
         wrap.classList.remove("hold");
         wrap.classList.add("exhale");
         face.textContent = "🐧";
-        phaseEl.textContent = "慢慢呼气～";
+        phaseEl.textContent = "慢慢呼出去～";
       }, 5200));
 
       timers.push(setTimeout(() => {
@@ -662,8 +652,8 @@
         stop();
       } else {
         running = true;
-        SoundFX.tone(440, 0.22, "sine", 0.06, 0, 520);
-        btn.textContent = "暂停呼吸练习";
+        SoundFX.tone(440, 0.22, "sine", 0.055, 0, 520);
+        btn.textContent = "停下来歇会儿";
         btn.classList.add("running");
         runCycle();
       }
@@ -678,61 +668,62 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-amber">⚡ 06 · 能量快充站</span>
+        <span class="card-badge badge-amber">☀️ 06 · 攒一点暖光</span>
         <span class="card-page-num">6 / 7</span>
       </div>
-      <p class="card-quote">“你比自己低谷时想的靠谱得多，状态很快就能拉回来。”</p>
+      <p class="card-quote">“觉得冷或累的时候，不用急着往前走。随便点几下，先攒一点暖呼呼的小光。”</p>
       <div class="card-body">
         <div class="battery-stage" data-interactive="true">
           <div class="battery-shell">
             <div class="battery-body">
               <div class="battery-fill"></div>
-              <div class="battery-pct">12%</div>
+              <div class="battery-pct">15%</div>
             </div>
             <div class="battery-cap"></div>
           </div>
-          <button type="button" class="charge-btn">狂点快速充电 ⚡</button>
-          <div class="battery-msg">当前状态电量偏低，快点按钮拉满！</div>
+          <button type="button" class="charge-btn">攒一点小光 ☀️</button>
+          <div class="battery-msg">点一下就多一点暖光，不点也没关系 ☁️</div>
         </div>
       </div>
-      <div class="card-footer-tip">充完电点空白处或滑走 <span class="swipe-arrow">→</span></div>
+      <div class="card-footer-tip">点空白处划走看下一张 <span class="swipe-arrow">→</span></div>
     `;
 
     const fill = el.querySelector(".battery-fill");
     const pctEl = el.querySelector(".battery-pct");
     const btn = el.querySelector(".charge-btn");
     const msg = el.querySelector(".battery-msg");
-    let pct = 12;
+    let pct = 15;
+    fill.style.width = "15%";
     let celebrated = false;
 
     const states = [
-      "快充启动中…状态正在回升 ⚡",
-      "多巴胺恢复中，继续点！",
-      "过半啦！坏情绪已经被顶出去了 🧊",
-      "马上满格！高能模式准备就绪 🎯",
-      "满电复活！高能状态重新上线 🚀"
+      "一点点来，不着急 ☁️",
+      "又暖了一点点 ✨",
+      "慢悠悠攒着，够自己暖和就好 ☀️",
+      "暖呼呼的了，待着就很舒服 🐧",
+      "满格暖光已存好，留着慢慢用 🌙"
     ];
 
     btn.addEventListener("click", (e) => {
       e.stopPropagation();
-      pct = pct >= 100 ? pct + 1 : Math.min(100, pct + 18);
+      pct = pct >= 100 ? pct + 1 : Math.min(100, pct + 17);
       fill.style.width = `${Math.min(100, pct)}%`;
       pctEl.textContent = `${pct}%`;
 
       SoundFX.charge(pct);
       const rect = btn.getBoundingClientRect();
-      burstParticles(rect.left + rect.width / 2, rect.top, ["⚡", "✨", "🧊", "🚀"], 6);
+      burstParticles(rect.left + rect.width / 2, rect.top, ["☀️", "✨", "☁️", "🐧"], 6);
 
       if (pct >= 100) {
         fill.classList.add("full");
         msg.textContent = pct > 100
-          ? `超频充到 ${pct}% 啦！今天稳赢 🚀`
+          ? `多出来的暖光（${pct}%）也先帮你存着 ✨`
           : states[4];
-        btn.textContent = "继续超频充电 🚀";
+        btn.textContent = "再多存一点 ☀️";
         if (!celebrated) {
           celebrated = true;
           SoundFX.celebrate();
-          burstParticles(window.innerWidth / 2, window.innerHeight / 2, ["⚡", "✨", "🚀", "🐧", "🧊"], 16);
+          burstParticles(window.innerWidth / 2, window.innerHeight / 2, ["☀️", "✨", "☁️", "🐧", "🌙"], 15);
         }
       } else if (pct >= 75) {
         fill.classList.add("mid");
@@ -755,10 +746,10 @@
     el.className = "card";
     el.innerHTML = `
       <div class="card-header">
-        <span class="card-badge badge-ice">🐧 07 · 硬核事实核验</span>
+        <span class="card-badge badge-ice">🐧 07 · 一直都在的事</span>
         <span class="card-page-num">7 / 7</span>
       </div>
-      <p class="card-quote">“不管今天发生了什么，下面这几条事实永远为 True：”</p>
+      <p class="card-quote">“不管今天过得怎么样，下面这几件事一直都在：”</p>
       <div class="card-body">
         <div class="facts-panel">
           <div class="fact-row">
@@ -776,9 +767,9 @@
           <div class="fact-row fact-startup">
             <span class="fact-icon">🚀</span>
             <span>我带你创业</span>
-            <span class="fact-subtag">企鹅合伙人 🐧</span>
+            <span class="fact-subtag">企鹅一直在 🐧</span>
           </div>
-          <p class="facts-signoff">—— 状态已核验，准备搞大事 ✨</p>
+          <p class="facts-signoff">—— 不用急，慢慢来 🐧</p>
         </div>
       </div>
       <div class="card-footer-tip">再点一下翻到最后 <span class="swipe-arrow">→</span></div>
@@ -790,7 +781,7 @@
     const el = document.createElement("article");
     el.className = "card card-ending";
     el.innerHTML = `
-      <div class="card-badge badge-slate">🐧 EOF · End of Deck</div>
+      <div class="card-badge badge-slate">🐧 到最后啦</div>
       <div class="cover-center">
         <div class="ending-mascot">🐧</div>
         <h2 class="ending-title">好啦，翻到底啦</h2>
@@ -828,11 +819,11 @@
 
       if (extraTaps === 3) {
         SoundFX.celebrate();
-        burstParticles(x, y, ["🚀", "🐧", "✨", "⚡", "🧊"], 18);
-        floatLabel(x, y, "企鹅合伙人：回头带你搞大事 🚀");
+        burstParticles(x, y, ["🐧", "✨", "☁️", "🚀", "☀️"], 16);
+        floatLabel(x, y, "别不开心，我带你创业 🐧");
       } else {
         SoundFX.wiggle();
-        burstParticles(x, y, ["✨", "🧊", "🐧", "⚡"], 7);
+        burstParticles(x, y, ["✨", "☁️", "🐧", "🫧"], 7);
         const word = ENDING_FLOAT_WORDS[(extraTaps - 1) % ENDING_FLOAT_WORDS.length];
         floatLabel(x, y, word);
       }
@@ -841,7 +832,7 @@
     replayBtn.addEventListener("click", (e) => {
       e.stopPropagation();
       SoundFX.coverPop();
-      burstParticles(e.clientX || window.innerWidth / 2, e.clientY || window.innerHeight / 2, ["🐧", "✨", "🧊", "🚀"], 14);
+      burstParticles(e.clientX || window.innerWidth / 2, e.clientY || window.innerHeight / 2, ["🐧", "✨", "☁️", "🍃"], 14);
       rebuildDeck();
     });
 
@@ -913,13 +904,13 @@
     if (isCover) {
       SoundFX.coverPop();
       card.classList.add("pop-away");
-      burstParticles(cx, cy, ["🐧", "✨", "🧊", "⚡", "🚀"], 20);
-      floatLabel(cx, cy - 20, "坏情绪弹走啦 🐧");
+      burstParticles(cx, cy, ["🐧", "✨", "☁️", "🫧", "🍃"], 18);
+      floatLabel(cx, cy - 20, "弹走啦 🐧");
     } else {
       SoundFX.swipe();
       card.style.transform = "";
       card.classList.add(direction === "right" ? "fly-right" : "fly-left");
-      burstParticles(cx, cy, ["✨", "🧊", "⚡"], 7);
+      burstParticles(cx, cy, ["✨", "☁️", "🫧"], 7);
     }
 
     currentIndex += 1;
