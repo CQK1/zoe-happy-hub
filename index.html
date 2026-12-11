@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFF8F0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="description" content="专治不开心的可爱治愈小站，仅限 Zoe 本人签收 ✨" />
+  <meta property="og:title" content="Zoe · 不开心急救小站 ✨" />
+  <meta property="og:description" content="点一下弹走不开心，里面藏了几页给 Zoe 的小温暖 ☁️" />
+  <title>Zoe · 不开心急救小站 ✨</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Soft ambient drifting background blobs -->
+  <div class="bg-canvas" id="bgCanvas" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="bg-dots"></div>
+  </div>
+
+  <!-- Floating sparkles / confetti layer -->
+  <div class="fx-layer" id="fxLayer" aria-hidden="true"></div>
+
+  <!-- Main mobile app shell -->
+  <main class="app-shell" id="appShell">
+    <!-- Top HUD -->
+    <header class="top-bar" id="topBar">
+      <div class="brand-pill" id="brandPill">
+        <span class="brand-dot"></span>
+        <span>Zoe's Happy Hub</span>
+      </div>
+
+      <div class="progress-dots" id="progressDots" aria-label="页面进度"></div>
+
+      <div class="top-actions">
+        <button class="icon-btn" id="soundBtn" type="button" aria-label="开关音效" title="开关音效">
+          <span class="sound-icon" id="soundIcon">🔊</span>
+        </button>
+        <button class="icon-btn hidden" id="homeBtn" type="button" aria-label="回到封面" title="回到封面">
+          <span>↺</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Card Deck Stage -->
+    <section class="deck-stage" id="deckStage" aria-live="polite">
+      <!-- Cards are rendered and stacked here by app.js -->
+    </section>
+
+    <!-- Bottom gentle hint -->
+    <footer class="bottom-bar" id="bottomBar">
+      <div class="hint-pill" id="hintPill">点一下页面，弹走不开心 ✨</div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
