@@ -8,8 +8,8 @@
   --ink-main: #4a3b3c;
   --ink-soft: #7f6c6e;
   --ink-muted: #a99698;
-  --card-bg: rgba(255, 255, 255, 0.94);
-  --card-border: rgba(255, 255, 255, 0.95);
+  --card-bg: #ffffff;
+  --card-border: #fff4ee;
   --card-shadow:
     0 20px 44px -14px rgba(154, 108, 102, 0.18),
     0 6px 16px -4px rgba(154, 108, 102, 0.08),
